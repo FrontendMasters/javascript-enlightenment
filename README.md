@@ -4,7 +4,7 @@
 
 ### Written by [Cody Lindley](http://codylindley.com/)
 
-_Sponsored by [Frontend Masters](https://frontendmasters.com/), advancing your skills with in-depth, modern front-end engineering courses_
+_Sponsored by [Frontend Masters](https://master.dev/), advancing your skills with in-depth, modern front-end engineering courses_
 
 Today, tools like Babel have made it commonplace to see ES2015, ES2016, ES2017, ES2018, and ES2019 language updates/proposals in babelified source code. These compounding language changes can make it difficult to learn something like React, Apollo GraphQL, or Webpack.
 
@@ -44,7 +44,7 @@ Try and view the code examples as an extension of the words. First, read and re-
 
 **Read Online:**:
 
-[https://frontendmasters.com/books/javascript-enlightenment/](https://frontendmasters.com/books/javascript-enlightenment/)
+[https://master.dev/guides/javascript-enlightenment/](https://master.dev/guides/javascript-enlightenment/)
 
 ---
 
